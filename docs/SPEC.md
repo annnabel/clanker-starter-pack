@@ -1,6 +1,6 @@
 # Clanker starter pack: spec
 
-Status: third draft for review, 22 December 2026
+Status: third draft, 22 December 2026. The starter app (build order step 1) is built; the rest is not.
 
 ## Goal
 
@@ -162,7 +162,7 @@ The guide explains these rules in light of professional confidentiality and NSW 
 ## Starter app requirements
 
 - Next.js on Vercel, with data and sign-in from Supabase.
-- One simple example module: add, edit, delete, search, and a total. New modules follow its structure and stay in separate folders, so parallel work rarely collides.
+- One simple example module, a subscriptions tracker: add, edit, delete, search, and a total. New modules follow its structure and stay in separate folders, so parallel work rarely collides.
 - Fictional sample data, clearly labelled.
 - An export button, so they can keep a copy of their records.
 - If the database is not connected, a setup message appears instead of an error.
