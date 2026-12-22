@@ -4,7 +4,7 @@ A private "personal command centre" to build on with [Claude Code](https://code.
 
 > **Personal projects only.** Do not enter client, patient, matter, or employer information, in the app or in messages to Claude.
 
-Status: the app is ready to try. The coach, skills, and weekend guide described in the [spec](docs/SPEC.md) are still to come.
+Status: the app, coach, and skills are ready to try. The bug-finding exercise and weekend guide described in the [spec](docs/SPEC.md) are still to come.
 
 ## Put it online
 
@@ -20,6 +20,18 @@ These steps have not yet been tested with new accounts, so some button names may
 8. **Redeploy** in Vercel, because new settings only apply to new deployments. Then sign in.
 
 **Check it worked:** add a record, refresh, and confirm it is still there. Then open your address in a private browser window. You should see only the sign-in page.
+
+## Work with Claude
+
+Open your copy in Claude Code and type one of these:
+
+| Type | To |
+|---|---|
+| `/coach` | Find out what to do next, or get help when stuck |
+| `/brief` | Turn an idea into a written brief |
+| `/build` | Plan, build, and test it |
+| `/diagnose` | Find out why something is wrong |
+| `/publish` | Have it checked and reviewed, ready for you to put live |
 
 ## Good to know
 
