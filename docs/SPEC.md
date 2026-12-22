@@ -1,214 +1,263 @@
 # Clanker starter pack: spec
 
-Status: second draft for review, 22 December 2026
+Status: third draft for review, 22 December 2026
 
 ## Goal
 
-Take a lawyer or doctor who has never written code from no setup to a private, working tool they designed themselves. They should leave understanding how to direct Claude Code, how to check its work, and where it should not be trusted.
+Turn NSW lawyers and doctors with no coding background into Claude Code super users in one intensive weekend.
+
+By Sunday night, each person can:
+
+1. **Build**: take a new idea from brief to live app without the guide.
+2. **Customise**: write their own skills, agents, and `CLAUDE.md`.
+3. **Run work in parallel**: direct several sessions at once, then review and combine the results.
+4. **Automate and connect**: schedule a recurring task that uses their personal calendar or email safely.
 
 The product has two parts, both in this repository:
 
-1. **The guide**: a single HTML page.
-2. **The starter app**: a private app with sign-in, a database, and Claude Code's instruction files already set up. Each person makes their own copy on GitHub.
+- **The guide**: a single HTML page that runs the weekend.
+- **The starter app**: a private app with sign-in, a database, and Claude Code files, including a coach. Each person makes their own copy on GitHub.
+
+There is no live support. The guide, the coach, and Claude must be enough.
 
 ## Audience
 
-Friends and family who are lawyers and doctors, many around 25 and early in their careers.
+Friends and family who are lawyers and doctors in NSW, many around 25. They are intelligent, busy, used to dense material, and trained to question evidence. They lack software vocabulary, not ability.
 
-| They are | So the guide |
-|---|---|
-| Used to dense material and precise language | Explains why, not only where to click, and never cheers them on |
-| Short of time and interrupted often | Works in separate sittings and states what each stage produces |
-| Trained to question evidence | Treats checking Claude's work as the central skill |
-| Bound by confidentiality | Settles what data is allowed before anything is built |
-| New to software | Defines each technical term once, precisely, then uses it normally |
-| Often on locked-down work computers | Defaults to the browser, on a personal computer and personal accounts |
-
-They lack vocabulary, not ability. The guide should read like a good briefing note, not an app tutorial.
+- Explain why as well as how, and define each technical term once, precisely.
+- Move fast. Give full instructions the first time, a goal the second time, and nothing the third.
+- No quizzes, badges, jokes, or praise.
+- Use Australian English, and "CPD" rather than "CLE".
 
 ## Decisions
 
 | Topic | Decision |
 |---|---|
-| Finish line | A private tool, designed by them, live on Vercel with Supabase, and changed at least twice through Claude Code |
-| Format | Five-stage wizard with saved progress and optional deeper explanations |
-| Choosing a path | One comparison table with a default, replacing the quiz |
-| First project | Three professional starting points, or their own idea |
-| Starter files | Copied from this repository as a GitHub template |
-| Accounts | All created in stage 1 |
+| Use | Personal projects only, on personal devices and accounts |
+| Time | Friday setup, then two full days |
+| Project | One app that grows all weekend, then a solo build to prove the skills transfer |
+| Support | Guide and Claude only, with a coach skill |
+| Path | Browser by default, or the desktop app. Both use cloud sessions, so the steps are nearly the same. |
+| Terminal | Optional reading after the weekend. It adds installs and a third path to test, and none of the four goals needs it. |
+| Starter files | Private copy of this GitHub template |
+| Accounts | All created on Friday |
 | Look | Clean and minimal |
+
+## The project: a personal command centre
+
+A private app that brings together the things they keep track of. It starts with one module, and each lesson adds something real.
+
+| When | What the app gains |
+|---|---|
+| Saturday | One module, designed by them |
+| Sunday morning | Two more modules, built in parallel |
+| Sunday midday | A weekly briefing, produced automatically |
+
+Suggested modules, or their own idea:
+
+- **CPD log**: their own courses and hours against a target and period they enter
+- **Reading bank**: published cases, papers, and books, with notes, tags, and search
+- **Trip planner**: options, costs, and dates
+- **Training log**: sessions, personal bests, and trends
+- **Money goals**: savings targets and progress, with figures typed in by hand and no bank connections
+
+The CPD log is the suggested first module because its totals are easy to check by hand. It is a personal tracker, not an official record. CPD periods, categories, and amounts are entered by the person, because they differ by profession and change.
+
+## The weekend
+
+Times are estimates to test, not promises.
+
+| Block | Time | What they do | Proof they can do it |
+|---|---|---|---|
+| **Fri: Setup** | 1 hr | Read the data rules, check privacy settings, create accounts, copy the template | Claude answers a question about their repository |
+| **Sat 1: Direct** | 1.5 hrs | Learn how Claude Code works, then have it interview them and write `SPEC.md` | They find and correct at least one wrong assumption in the brief |
+| **Sat 2: Go live** | 1.5 hrs | Connect Vercel and Supabase, and create their sign-in | The starter app is live and refuses signed-out visitors |
+| **Sat 3: Build** | 2 hrs | Approve a plan, build the first module, publish it | Their module is live |
+| **Sat 4: Verify** | 1 hr | Test it against the brief, try to break it, undo a change | They find a planted bug that the existing tests miss |
+| **Sun 1: Customise** | 1.5 hrs | Improve `CLAUDE.md`, then write one skill and one agent from repeated Saturday work | A fresh session uses both correctly |
+| **Sun 2: Parallel** | 2 hrs | Brief two sessions on separate modules, review both, publish one at a time | Both modules are live and nothing else broke |
+| **Sun 3: Automate** | 1 hr | Connect a personal calendar and schedule a weekly briefing | A test run gives a correct briefing |
+| **Sun 4: Solo** | 2 hrs | Build a small new app from a fresh copy, without the guide | A working first version, live, with evidence that it meets its brief |
+
+Anyone who runs out of time should skip Sunday's automation block rather than the solo build. The app is usable from Saturday evening, so stopping early still leaves something finished.
+
+### What each super-user skill covers
+
+**Customise: which tool for which job**
+
+| Use | When |
+|---|---|
+| `CLAUDE.md` | A fact or preference applies every time |
+| Skill | They have explained the same procedure twice |
+| Agent | A side task needs a fresh view or would clutter the conversation |
+| Settings and hooks | A rule must hold every time, not just usually |
+
+**Parallel: how to avoid a mess**
+
+- Choose work that does not overlap, and give each session its own brief.
+- Each cloud session works on its own copy and branch.
+- Review every result as if a junior colleague wrote it. Publish one, check it, then publish the next.
+- The limit is how much they can review properly, not how many sessions they can start.
+
+**Automate: how to do it safely**
+
+- Run the task by hand first, and schedule it only once the result is reliable.
+- Start with calendar only. Email is an optional extension.
+- New scheduled tasks include all connected services by default, so remove every one the task does not need.
+- The briefing is read, not acted on. It may write a draft, but never sends, deletes, or invites.
+- Emails and web pages can contain text written to manipulate Claude. Treat what it reads as information, never as instructions.
+
+## The coach
+
+`/coach` replaces live support.
+
+- Reads `PROGRESS.md` to see which block they are on and what they have shown.
+- **Asks before telling.** It gives a hint, then a stronger hint, then the answer.
+- **Checks evidence.** A block is complete when its proof exists, not when the person says so.
+- **Reviews how they direct Claude**, pointing to a vague brief or an unchecked claim and showing a better version.
+- Holds back its help during the solo build, except for setup failures and safety problems.
+- After the weekend, offers one optional 20-minute challenge at a time, because skills learned in two days fade without use.
+
+The coach can be wrong too. The guide says so, and gives the official help page for each service.
 
 ## Data rules
 
-These appear in stage 1, before any account is created, and again before the first build prompt.
+Shown on Friday before any account is created, and repeated before the first build and before connecting any service.
 
-1. **No client, patient, or matter information**, in the app or in any message to Claude. This includes screenshots, pasted emails, and files.
-2. **Removing names is not enough.** Dates, rare conditions, and unusual facts can still identify someone. Use invented data.
-3. **This is a personal project.** Using it for work needs approval from their firm, hospital, or regulator first.
-4. **No tools that decide.** Nothing that calculates doses, suggests diagnoses, or determines legal deadlines. Errors there cause harm, and clinical tools may be regulated.
+1. **No client, patient, matter, or employer information**, in the app or in any message, screenshot, or file given to Claude.
+2. **Removing names is not enough.** Dates, rare conditions, and unusual facts can identify someone.
+3. **Personal accounts only.** Do not connect a work email or calendar, or a personal calendar that shows work entries with client or patient details.
+4. **No tools that decide.** Nothing that calculates doses, suggests diagnoses, or determines legal deadlines.
+5. **If it becomes useful for work, stop.** Work use needs employer approval and a different setup, which this guide does not cover.
 
-The guide links to Anthropic's current privacy terms and shows where to review the setting for model training. It does not claim that this setup meets HIPAA, GDPR, or professional secrecy duties.
+The guide also shows how to check Claude's model improvement setting. Anthropic's current help pages say that with it on, data from personal plans, including Claude Code, can be used for training and kept for up to five years. With it off, 30-day retention applies. The guide recommends turning it off and links to the source.
 
-## The journey
-
-| Stage | What they do | What they have at the end | Concept explained |
-|---|---|---|---|
-| **1. Set up** | Read the data rules, choose a path, create accounts, copy the template | Their own repository | What an agent is, and how it differs from chat; repository |
-| **2. Brief** | Open Claude Code, question it about the starter app, then have it interview them about their idea | A one-page `SPEC.md` they have read and corrected | Context, and why a precise brief matters |
-| **3. Go live** | Import the repository into Vercel, add Supabase, create their own sign-in | The unmodified app, live and private | Hosting, database, access rules |
-| **4. Build and check** | Start a fresh session, approve a plan, build, test it against the brief, publish | Their tool, live | Branch, preview, merge; permissions |
-| **5. Work well** | Make a second change with less guidance, undo a change, and adjust `CLAUDE.md` | A repeatable way of working | Skills, agents, and when to use each |
-
-They use Claude Code in stage 2, before any hosting work. If stage 3 goes wrong, they already know how to ask Claude for help.
-
-### Choosing a path
-
-| Path | Choose it if | Trade-off |
-|---|---|---|
-| **Browser (default)** | You want nothing installed, or your computer is locked down | Needs a connection; changes are seen through preview links |
-| **Desktop app** | You prefer an app and expect to keep using it | One install |
-| **Terminal** | You want the full version and are happy learning commands | Also needs Git and Node |
-
-The browser and desktop paths use Claude Code's cloud sessions, where people select their GitHub repository from a list. The guide shows only the chosen path and lets them switch.
-
-### Starting points
-
-| Project | What it does | What it teaches |
-|---|---|---|
-| **CPD / CLE log** | Records courses, hours, and categories, and shows progress against a target they enter | Totals that can be checked by hand |
-| **Knowledge bank** | Stores published cases, guidelines, or papers with their own notes, tags, and search | Structuring information and finding it again |
-| **Rota and swaps** | Shares a rota with invited colleagues, tracks swaps, and shows how evenly shifts are split | Rules, shared access, and edge cases |
-
-The CPD log is the suggested default: useful to both professions, low risk, and easy to verify. A rota contains colleagues' details, so the guide builds it with invented names and asks people to get agreement before using real ones.
-
-For their own idea, Claude's interview covers the user, the problem, the data, what is out of scope, and how they will know it works. If the idea breaks a data rule, Claude says so and suggests a safer version.
+The guide explains these rules in light of professional confidentiality and NSW and Commonwealth privacy law, but gives no legal advice.
 
 ## Teaching people to check the work
 
-This is the part most guides skip, and the part this audience is best equipped for.
-
-- **Before building:** write three to five statements that must be true, such as "hours from last year do not count towards this year".
-- **During:** Claude turns those statements into automated tests and shows the results.
-- **After:** the person tries each statement in the preview, including one input designed to break it.
-- **Second opinion:** the reviewer agent examines the change without having seen the original conversation.
-- **Limits:** passing tests show only that the tested cases work. The guide includes one real example of Claude being confidently wrong.
+1. **Before:** write three to five statements that must be true, such as "hours from last period do not count towards this one".
+2. **During:** Claude turns them into automated tests and shows the results.
+3. **After:** try each statement by hand, plus one input designed to break it.
+4. **Second opinion:** the reviewer agent examines the change without having seen the conversation.
+5. **Limits:** passing tests show only that the tested cases work. Saturday's planted bug demonstrates this.
 
 ## Guide requirements
 
 **Must have**
 
 - One self-contained HTML file with no build step or tracking.
-- Five stages. Each opens with its outcome and the accounts it needs, and can be left and resumed.
-- Short instructions by default, with expandable "Why this matters" sections.
-- A "You should see" line after each action that could fail.
-- Troubleshooting for the most likely failures, plus a way to describe any other problem to Claude.
-- A one-page reference with the glossary, prompts, and habits, which also prints cleanly.
+- A weekend overview showing every block, its estimated time, and its proof.
+- For each block: the outcome, the reason, the steps, a "You should see" line where something could fail, and the likely fixes.
+- Instructions that thin out across the weekend, with full steps available on request.
+- Expandable detail for people who want to go deeper.
+- A printable reference: glossary, which tool for which job, prompt patterns, and safety rules.
 - Progress saved in the browser, copy buttons, light and dark mode, phone width, keyboard use, and WCAG 2.1 AA.
 - A visible "Last checked" date.
 
-**Leave out**
+**Leave out:** a simulated Claude Code, video, analytics, and a detailed terminal course.
 
-- Quizzes, badges, celebrations, jokes, and praise
-- Metaphors for terms that can simply be defined
-- A simulated Claude Code, video, translations, or analytics
-
-**Look:** one reading column, one accent colour, a system font, and a persistent stage list. Screenshots only where a control is hard to find.
+**Look:** one reading column, one accent colour, a system font, and a persistent list of blocks. Screenshots only where a control is hard to find.
 
 ## Starter app requirements
 
 - Next.js on Vercel, with data and sign-in from Supabase.
-- One working example: a private list of records with add, edit, delete, search, and a total.
+- One simple example module: add, edit, delete, search, and a total. New modules follow its structure and stay in separate folders, so parallel work rarely collides.
 - Fictional sample data, clearly labelled.
+- An export button, so they can keep a copy of their records.
 - If the database is not connected, a setup message appears instead of an error.
 - `npm run check` runs the type check, lint, and tests without needing a live database.
+- A separate exercise branch contains the planted bug, so it never reaches the live app.
 
 ### Access and security
 
-- **Private by default.** Nothing is visible without signing in.
-- **No public sign-up.** The owner creates each account in Supabase, which also avoids setting up email delivery.
-- Supabase row-level security limits people to their own records. Shared projects such as the rota add access for signed-in colleagues explicitly.
-- Tests confirm that a signed-out visitor, and a second user, cannot read private records.
+- Nothing is visible without signing in, and there is no public sign-up. The owner creates their account in Supabase.
+- Row-level security limits each person to their own records. Tests cover signed-out visitors and a second user.
 - The browser receives only Supabase's publishable key. The secret key is never used in the app or pasted into Claude.
-- Claude writes database changes as files and explains each one. The person runs it in Supabase. Changes that delete data need a separate, explicit confirmation.
+- Claude writes database changes as files and explains them. The person runs them in Supabase.
+- Preview links share the live database. During the weekend, database changes may only add things, and anything that deletes data needs a backup and explicit confirmation.
 
 ## Claude Code files
 
 | File | Purpose |
 |---|---|
-| `CLAUDE.md` | Project facts, data rules, how to run checks, and how to explain things: precise, no jargon without a definition, no condescension. Under 200 lines. |
-| `.claude/skills/brief/SKILL.md` | Interviews the owner and writes `SPEC.md`, including the statements to test |
-| `.claude/skills/build/SKILL.md` | Plans from `SPEC.md`, builds, writes tests, and reports evidence |
-| `.claude/skills/diagnose/SKILL.md` | Reproduces a problem and finds its cause before changing anything |
-| `.claude/skills/publish/SKILL.md` | Runs checks, calls the reviewer, and summarises the change and its risks |
-| `.claude/agents/reviewer.md` | Read-only review of the change against `SPEC.md`, the data rules, and access rules |
+| `CLAUDE.md` | Project facts, data rules, how to run checks, and how to explain things. Starts short so they can improve it on Sunday. |
+| `PROGRESS.md` | Blocks completed, with their proof |
+| `.claude/skills/coach/SKILL.md` | The coach described above |
+| `.claude/skills/brief/SKILL.md` | Interviews them and writes `SPEC.md` |
+| `.claude/skills/build/SKILL.md` | Plans from the brief, builds, tests, and reports evidence |
+| `.claude/skills/diagnose/SKILL.md` | Finds the cause of a problem before changing anything |
+| `.claude/skills/publish/SKILL.md` | Runs checks, calls the reviewer, and summarises risks |
+| `.claude/agents/reviewer.md` | Read-only review against the brief, data rules, and access rules |
 | `.claude/settings.json` | Blocks reading `.env` files and force-pushing |
 
+- Their own skill and agent are left for them to write. The supplied ones are worked examples.
 - Custom commands have merged into skills, so there is no `.claude/commands` folder.
-- Claude Code reads `AGENTS.md` by default only when there is no `CLAUDE.md`. We use `CLAUDE.md` alone.
-- `CLAUDE.md` guides Claude but does not enforce anything. The guide says this directly: the data rules depend on the person, not the software.
+- We use `CLAUDE.md` alone, because Claude Code reads `AGENTS.md` by default only when there is no `CLAUDE.md`.
 - Model names and version numbers stay out of the guide, because they change often.
-
-### Habits the guide teaches
-
-1. Brief Claude as you would a capable colleague who has no background: goal, constraints, and what good looks like.
-2. For larger work, agree the plan before the build.
-3. Ask for evidence, not reassurance.
-4. Start a new session for each separate task, or after two failed corrections.
-5. Publish small changes that are easy to undo.
-6. When you correct Claude twice on the same point, add it to `CLAUDE.md`.
 
 ## Costs to state upfront
 
-- Claude Code needs a paid Claude plan. The guide links to current pricing.
-- Vercel and Supabase have free plans intended to cover this project. The guide states their limits on work use.
-- Supabase can pause a free project after about a week of low activity. The guide shows how to restore it.
+- Claude Code needs a paid Claude plan. Parallel sessions use up its limits faster, so the guide says which plan the weekend was tested on.
+- Vercel's free Hobby plan is limited to personal, non-commercial use, which fits this project.
+- Supabase has a free plan, but can pause a project after about a week of low activity. The guide shows how to restore it.
 
 ## Main risks
 
 | Risk | Response |
 |---|---|
-| Someone enters client or patient information | Data rules come first and are repeated before building; sample data is fictional. This lowers the risk but cannot remove it. |
-| A personal tool quietly becomes a work tool | Stage 5 lists what must change first: approval, contracts with each provider, backups, and a professional review |
-| Four services mean many places to fail | Claude Code comes early, each stage ends with a check, and every path is tested with new accounts |
-| The guide goes out of date | "Last checked" date, few screenshots, and links to official instructions |
-| People trust a polished result too much | Checking is part of stage 4, not an optional extra |
+| Too much for one weekend | Saturday stands alone, each block can be resumed, and there is an agreed block to skip |
+| Usage limits stop them mid-block | Test on the cheapest suitable plan, state the result, and limit parallel work to two sessions |
+| Setup fails with nobody to ask | Friday setup leaves time to recover; Claude is available before hosting begins |
+| Client or patient information gets in | Rules repeated at each risky point, and no work accounts. This lowers the risk but cannot remove it. |
+| A connected service exposes or changes something | Calendar first, only the connections needed, no sending or deleting |
+| They finish by copying, without learning | Proof for every block, thinner instructions, and a solo build |
+| Skills fade after the weekend | A real app they use, a weekly briefing, and optional coach challenges |
+| Screens or features change | "Last checked" date and links to official instructions |
 
 ## Done when
 
-- [ ] Two lawyers and two doctors finish without live help.
-- [ ] Each can explain, in their own words, what Claude changed and how they checked it.
-- [ ] Each makes a second change without step-by-step instructions.
-- [ ] None of them describes the guide as patronising or says a term was left unexplained.
-- [ ] All three paths have been completed with brand-new accounts.
-- [ ] All three starting points, and one original idea, pass `npm run check`.
+- [ ] Two lawyers and two doctors complete the weekend with no human help.
+- [ ] All four publish a solo app that meets its own brief.
+- [ ] Each can explain when to use `CLAUDE.md`, a skill, and an agent, using their own examples.
+- [ ] Each publishes two pieces of parallel work without breaking the app.
+- [ ] Each has a scheduled briefing with only the connections it needs.
+- [ ] At least three find the planted bug without being given the answer.
+- [ ] Four weeks later, at least three have used Claude Code in the past week.
 - [ ] Signed-out visitors and other users are refused access to private records.
-- [ ] The guide passes an accessibility check and works at phone width.
+- [ ] Browser and desktop paths have both been completed with new accounts, and the guide passes an accessibility check.
 
 ## To confirm while building
 
 - **Supabase through Vercel:** the exact screens, whether it creates the Supabase account, and the names of the settings it adds.
-- **Privacy:** Anthropic's current terms for personal plans, including training and retention, and how they apply to cloud sessions.
-- **Work use:** what Vercel's and Supabase's free plans permit.
-- **Preview links:** previews share the live database unless a second one is set up. Decide whether that is acceptable once people have real records.
-- **Cloud sessions in the desktop app:** walk through with a new account.
+- **Scheduled tasks:** these are a research preview. Confirm they work with personal calendar connections, and exactly which permissions those request.
+- **Usage limits:** whether the entry-level paid plan can complete the weekend.
+- **NSW rules:** current guidance on AI and confidentiality from the Law Society of NSW, Ahpra, and NSW Health. Our search did not find it.
+- **CPD details:** sources disagreed on categories for both professions, so the guide should link to the regulators rather than state the rules.
+- **Desktop path:** walk through cloud sessions with a new account.
 
 ## Repository setup
 
 - The guide lives at `docs/index.html`, published with GitHub Pages. The starter app lives at the top level.
 - The owner needs to turn on "Template repository" and GitHub Pages in the repository settings.
-- The guide tells people to make their copy private. Browser users then need to install the Claude GitHub App.
+- People make their copy private, so they need to install the Claude GitHub App.
+- A normal template copy includes only the main branch. The guide must tell people to include all branches, or the bug exercise will be missing.
 - Personal copies include `docs/`. `CLAUDE.md` tells Claude to ignore it.
 
 ## Build order
 
-1. Starter app with sign-in, access rules, and checks
-2. Claude Code files, tested on all three starting points and one original idea
-3. A full run-through with new accounts, noting every screen
+1. Starter app with sign-in, access rules, export, and checks
+2. Claude Code files, including the coach and planted bug
+3. A full weekend run-through with new accounts, noting every screen, time, and usage limit
 4. The guide, written from those notes
 5. Testing with two lawyers and two doctors, then fixes
 
 ## Sources
 
 - [Claude Code changelog](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) (read at version 2.1.355)
-- Claude Code docs: [desktop](https://code.claude.com/docs/en/desktop-quickstart), [web](https://code.claude.com/docs/en/web-quickstart), [memory](https://code.claude.com/docs/en/memory), [skills](https://code.claude.com/docs/en/skills), [subagents](https://code.claude.com/docs/en/sub-agents), [permissions](https://code.claude.com/docs/en/permissions), [best practices](https://code.claude.com/docs/en/best-practices)
-- [Supabase project pausing](https://supabase.com/docs/guides/platform/free-project-pausing) and [Supabase on the Vercel Marketplace](https://supabase.com/docs/guides/integrations/vercel-marketplace) (search summaries only)
+- Claude Code docs: [desktop](https://code.claude.com/docs/en/desktop-quickstart), [web](https://code.claude.com/docs/en/web-quickstart), [scheduled tasks](https://code.claude.com/docs/en/routines), [memory](https://code.claude.com/docs/en/memory), [skills](https://code.claude.com/docs/en/skills), [subagents](https://code.claude.com/docs/en/sub-agents), [best practices](https://code.claude.com/docs/en/best-practices), [data usage](https://code.claude.com/docs/en/data-usage)
+- Anthropic: [model improvement setting](https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings) and [retention](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data)
+- CPD: [Law Society of NSW](https://www.lawsociety.com.au/practising-law-in-NSW/working-as-a-solicitor-in-NSW/your-practising-certificate/CPD) and [Medical Board of Australia](https://www.medicalboard.gov.au/Professional-Performance-Framework/CPD/What--do-I-need-to-do.aspx)
+- [Vercel Hobby plan](https://vercel.com/docs/plans/hobby), [Supabase project pausing](https://supabase.com/docs/guides/platform/free-project-pausing), and [Supabase on the Vercel Marketplace](https://supabase.com/docs/guides/integrations/vercel-marketplace)
+
+The scheduled tasks, data usage, Anthropic privacy, CPD, Vercel, and Supabase pages were read as search summaries only. Check them in full before writing the guide.
