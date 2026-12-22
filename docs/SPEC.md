@@ -1,6 +1,6 @@
 # Clanker starter pack: spec
 
-Status: third draft, 22 December 2026. The starter app (build order step 1) is built; the rest is not.
+Status: third draft, 22 December 2026. The starter app (build order step 1) and the Claude Code files in step 2 are built. The planted bug and the rest are not.
 
 ## Goal
 
